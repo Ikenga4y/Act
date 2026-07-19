@@ -5,11 +5,11 @@ test('Login only - 6 Accounts Parallel', async () => {
 
     // List your 6 accounts here
     const accounts = [
-    { phone: '07066146650', password: 'taSsy534' },
-    { phone: '09124402771', password: 'SAssy092' },
-    { phone: '08130192272', password: 'FAssy456/6' },
-    
-  ];
+    { phone: '9134672016', password: 'Sunday$200' },
+
+    { phone: '07044202312', password: 'Bouncer1234' },
+    { phone: '9038400175', password: 'Xdollar1234' }
+ ];
 
     let browser;
 
@@ -175,7 +175,7 @@ test('Login only - 6 Accounts Parallel', async () => {
                     console.log(`${accountLabel} Waiting until "View" or "Bet Now" appears...`);
 
                     const startTime = Date.now();
-                    const timeout = 60 * 1000;
+                    const timeout = 10* 60 * 1000;
 
                     while (true) {
                         if (Date.now() - startTime >= timeout) {
