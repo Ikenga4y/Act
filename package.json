@@ -1,0 +1,11 @@
+{
+  "name": "google-search-bot",
+  "version": "1.0.0",
+  "description": "A Playwright bot to search Google for 'ball' and take a screenshot",
+  "scripts": {
+    "test": "npx playwright test"
+  },
+  "dependencies": {
+    "@playwright/test": "^1.38.0"
+  }
+}
